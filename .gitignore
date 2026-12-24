@@ -1,0 +1,4 @@
+__pycache__/
+# the font is copyrighted: never commit it
+*.ttf
+*.otf
